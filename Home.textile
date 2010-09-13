@@ -11,3 +11,6 @@ java -cp paradis.jar mx.lhchavez.paradis.client.Client http://server:17252/
 
 java -jar paradis.jar
  This is the default interface for end-users
+
+Acknowledgements
+Gabriel Barzola, Lorena Ruiz, Jesús Reséndiz and Begoña Mondragón, who helped me throughout the development of this library.
