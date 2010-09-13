@@ -12,5 +12,8 @@ java -cp paradis.jar mx.lhchavez.paradis.client.Client http://server:17252/
 java -jar paradis.jar
  This is the default interface for end-users
 
+Requirements
+You need Restlet 2.0 ( http://www.restlet.org/downloads/2.0/restlet-jse-2.0m6.zip ) to be able to run the server.
+
 Acknowledgements
 Gabriel Barzola, Lorena Ruiz, Jesús Reséndiz and Begoña Mondragón, who helped me throughout the development of this library.
